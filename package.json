@@ -1,0 +1,22 @@
+{
+  "name": "google-ads-car-wash",
+  "version": "1.0.0",
+  "description": "Create Google Ads with images for car wash business",
+  "main": "gads.js",
+  "scripts": {
+    "start": "node gads.js"
+  },
+  "keywords": [
+    "google-ads",
+    "advertising",
+    "car-wash"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^16.3.1",
+    "facebook-nodejs-business-sdk": "^24.0.0",
+    "form-data": "^4.0.4",
+    "google-ads-api": "^21.0.1"
+  }
+}
